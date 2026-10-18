@@ -1,0 +1,15 @@
+系统工程中心：
+组织定位：系统工程中心面向闪存事业群建立系统产品的长期竞争力，聚焦前沿系统技术、推动技术探索、能力沉淀；构建跨事业部共享技术生态，驱动协同创新与规模复用；建设事业群研发运营体系，持续提升研发资源配置与投入产出效率，赋能各事业部产品核心竞争力，构筑闪存事业群可持续的竞争优势。
+系统技术工程部，介质架构工程部、硬件系统工程部、系统平台工程部、系统运营工程部。
+
+System Engineering Center
+
+System Platform Engineering
+
+DevOps Engineering
+
+Digital Platform Engineering
+
+SSD System Tools Engineering
+
+AI Infra Engineering
